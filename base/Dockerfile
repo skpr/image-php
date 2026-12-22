@@ -67,6 +67,7 @@ RUN apk --update --no-cache add \
       optipng \
       tesseract-ocr \
       tesseract-ocr-dev \
+      tesseract-ocr-data-eng \
       poppler-utils \
       libsodium
 

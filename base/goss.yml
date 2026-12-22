@@ -16,3 +16,10 @@ command:
   skprmail:
     exec: "skprmail --help"
     exit-status: 0
+
+  tesseract:
+    # docconv needs language data to read text from images and scanned PDFs.
+    exec: "tesseract --list-langs"
+    exit-status: 0
+    stdout:
+      - "eng"
